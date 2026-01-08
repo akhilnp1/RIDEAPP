@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../../GEOLOCATION"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Test"
+	}
+}
